@@ -17,32 +17,7 @@
   }
 }
 
-.brand-logo {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  text-decoration: none;
-  color: $Secundarios-WHITE;
 
-  &__badge {
-    @include flex-center;
-    width: 30px;
-    height: 34px;
-    background-color: $Primarios-AZUL;
-    font-family: $FontFamily-Encabezado1;
-    font-size: $FontSize-Logo;
-    font-weight: $FontWeight-Bold;
-    line-height: 1;
-  }
-
-  &__text {
-    font-family: $FontFamily-Encabezado1;
-    font-size: $FontSize-Logo;
-    font-weight: $FontWeight-Bold;
-    letter-spacing: 0.5px;
-    text-transform: uppercase;
-  }
-}
 
 .main-nav {
   display: flex;
@@ -79,22 +54,3 @@
   }
 }
 
-.btn-configura {
-  @include button($Primarios-AZUL, $Secundarios-WHITE);
-  font-family: $FontFamily-Paragraph;
-  font-size: $FontSize-MenuItem;
-  font-weight: $FontWeight-Bold;
-  padding: 12px 20px;
-  border-radius: 2px;
-  text-decoration: none;
-  transition: opacity 0.2s ease;
-
-  &:hover {
-    opacity: 0.9;
-  }
-
-  @include respond-to("small") {
-    order: 2;
-    padding: 10px 14px;
-  }
-}

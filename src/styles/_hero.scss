@@ -1,0 +1,51 @@
+@use "globals" as *;
+
+.hero {
+  min-height: 620px;
+  background-image: linear-gradient(
+      90deg,
+      rgba($Primarios-BLACK, 0.55) 0%,
+      rgba($Primarios-BLACK, 0.15) 55%,
+      transparent 100%
+    ),
+    url("../assets/hero.jpg");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  padding: 64px 0;
+
+  &__content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: $md;
+  }
+
+  &__title {
+    font-family: $FontFamily-Encabezado1;
+    font-size: $FontSize-H1;
+    font-weight: $FontWeight-Bold;
+    line-height: $LineHeight-H1;
+    color: $Primarios-AZUL;
+    text-transform: uppercase;
+
+    @include respond-to("small") {
+      font-size: 56px;
+      line-height: 52px;
+    }
+  }
+
+  &__text {
+    font-family: $FontFamily-Paragraph;
+    font-size: $FontSize-MenuItem;
+    font-weight: $FontWeight-Regular;
+    line-height: 1.6;
+    color: $Secundarios-WHITE;
+    max-width: 390px;
+  }
+
+  &__btn {
+    margin-top: 8px;
+  }
+}

@@ -49,45 +49,4 @@ body {
   }
 }
 
-.model-card {
-  background-color: $Secundarios-WHITE;
-  padding: $md;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
 
-  &__image {
-    width: 100%;
-    height: 230px;
-    object-fit: contain;
-    margin-bottom: $sm;
-  }
-
-  &__info {
-    display: flex;
-    align-items: baseline;
-    gap: 8px;
-    flex-wrap: wrap;
-
-    @include respond-to("small") {
-      flex-direction: column;
-      gap: 2px;
-    }
-  }
-
-  &__title {
-    font-family: $FontFamily-Encabezado-2;
-    font-size: $FontSize-Logo;
-    font-weight: $FontWeight-Bold;
-    line-height: 1.1;
-    color: $Primarios-BLACK;
-    text-transform: uppercase;
-  }
-
-  &__price {
-    font-family: $FontFamily-Paragraph;
-    font-size: $FontSize-MenuItem;
-    font-weight: $FontWeight-Bold;
-    color: $Primarios-AZUL;
-  }
-}
