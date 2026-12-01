@@ -1,10 +1,18 @@
-import { defineConfig } from "vite";
+import { defineConfig } from 'vite';
+import { resolve } from 'path';
 
 export default defineConfig({
-  root: "./src", // Cambia la raíz del proyecto a "src"
-  base: "./", // Asegura que las rutas funcionen al subirlo a GitHub Pages
+  base: './',
+  root: './src',
   build: {
-    outDir: "../docs", // Los archivos construidos irán a la carpeta "docs"
+    outDir: '../docs',
     emptyOutDir: true,
+    rollupOptions: {
+      input: {
+        main: resolve(__dirname, 'src/index.html'),
+        modelos: resolve(__dirname, 'src/modelos.html'),
+      },
+    },
   },
 });
+
